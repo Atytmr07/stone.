@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir \"C:\\\\Projects\\\\websites\\\\stone\")",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --yes)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3010/)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:54596/)",
+      "PowerShell(netstat -ano)",
+      "PowerShell($proc = Get-Process -Id 14244 -ErrorAction SilentlyContinue; if \\($proc\\) { \"$\\($proc.Name\\): $\\($proc.MainWindowTitle\\)\" } else { \"Not found\" })",
+      "Bash(curl -s http://localhost:3010/)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:64775/)",
+      "PowerShell(Get-ChildItem -Path \"$env:USERPROFILE\\\\Downloads\" | Format-Table Name -AutoSize)",
+      "Bash(git init *)"
+    ]
+  }
+}
